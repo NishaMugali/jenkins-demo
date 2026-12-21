@@ -2,9 +2,8 @@
 
 set -e
 
-echo "Hello from GitHub!"
-echo "Starting Jenkins error testing"
+echo "Starting Jenkins failure testing"
 
-echo "This command is now fixed"
+ech "This command will fail"
 
-echo "Build completed successfully"
+echo "This line should not execute"
