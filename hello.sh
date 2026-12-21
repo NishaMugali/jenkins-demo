@@ -1,8 +1,10 @@
 #!/bin/bash
 
+set -e
+
 echo "Hello from GitHub!"
 echo "Starting Jenkins error testing"
 
-ech "This command contains an error"
+echo "This command is now fixed"
 
 echo "Build completed successfully"
