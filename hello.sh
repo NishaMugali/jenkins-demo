@@ -1,8 +1,8 @@
 #!/bin/bash
 
 echo "Hello from GitHub!"
-echo "Jenkins is executing my script."
-echo "This is my second Jenkins practical."
+echo "Starting Jenkins error testing"
 
+ech "This command contains an error"
 
-echo "Automatic Jenkins build testing!"
+echo "Build completed successfully"
